@@ -3,7 +3,7 @@ const DOSSIERS = {
     id: 'DS-01',
     title: 'FEED Manager · Pipeline ETL Marketplaces',
     category: 'Data & Automatisation',
-    period: '2022 – 2024',
+    period: '2023 – 2024',
     context: 'Entreprise · E-commerce',
     problem:
       'La consolidation hebdomadaire des performances reposait sur 160 fichiers CSV marketplaces aux schémas hétérogènes. Le traitement manuel mobilisait 3 jours complets par semaine et limitait le temps consacré à l’analyse commerciale.',
@@ -19,7 +19,7 @@ const DOSSIERS = {
     id: 'DS-02',
     title: 'Minuit Agency · Dealworking',
     category: 'Produit & AMOA',
-    period: '2024 – 2025',
+    period: '2025 – 2026',
     context: 'Agence · Application Web B2B',
     problem:
       'Lancer une application web B2B avec un budget contraint et une échéance ferme d’un mois, tout en cadrant des attentes initiales incluant des fonctionnalités avancées d’IA.',
@@ -35,7 +35,7 @@ const DOSSIERS = {
     id: 'DS-03',
     title: 'Minuit Agency · Musicland',
     category: 'Produit & AMOA',
-    period: '2024 – 2025',
+    period: '2025 – 2026',
     context: 'Agence · Application Mobile',
     problem:
       'Développement depuis zéro d’une application mobile sous React Native et Firebase face à des évolutions fréquentes de la vision client créant un fort risque de dérive de périmètre (scope creep).',
